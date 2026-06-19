@@ -1,0 +1,29 @@
+﻿  Building 'ndislwf4' with toolset 'WindowsKernelModeDriver10.0' and the 'Universal' target platform.
+  Stamping x64\Debug\ndislwf4.inf
+  Stamping [Version] section with DriverVer=02/23/2026,10.58.9.215
+C:\Users\DELL\Desktop\NDIS\ndislwf4\ndislwf4.inf(8-8): warning 1324: [Version] section should specify PnpLockdown=1 to prevent external apps from modifying installed driver files.
+  precomp.c
+  device.c
+  filter.c
+  flt_dbg.c
+  packetparse.c
+  Generating Code...
+  ndislwf4.vcxproj -> C:\Users\DELL\Desktop\NDIS\ndislwf4\x64\Debug\ndislwf4.sys
+  Done Adding Additional Store
+  Successfully signed: C:\Users\DELL\Desktop\NDIS\ndislwf4\x64\Debug\ndislwf4.sys
+  
+  Driver is 'Universal'.
+  .........................
+  Signability test complete.
+  
+  Errors:
+  None
+  
+  Warnings:
+  None
+  
+  Catalog generation complete.
+  C:\Users\DELL\Desktop\NDIS\ndislwf4\x64\Debug\ndislwf4\ndislwf4.cat
+  Done Adding Additional Store
+  Successfully signed: C:\Users\DELL\Desktop\NDIS\ndislwf4\x64\Debug\ndislwf4\ndislwf4.cat
+  
